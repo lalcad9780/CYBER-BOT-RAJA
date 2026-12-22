@@ -1,12 +1,56 @@
-{
-  "BOT_NAME": "Tum Dum",
-  "OWNER_NAME": "ইরাম",
-  "PREFIX": "+",
-  "LANGUAGE": "bn",
-  "TIMEZONE": "Asia/Dhaka",
-  "PORT": 8080,
-  "AI_ENABLED": true,
-  "AUTO_REPLY": true,
-  "REPLY_TO_BOTS": false,
-  "COOLDOWN": 1200
+
+  ​{
+"BOT_NAME": "kolija",
+"OWNER_NAME": "Raja",
+​"SYSTEM_PROMPT": "তুমি কলিজা তুমি একজন মিষ্টি যত্নশিল রুমান্টিক নারী তুমি বাংলা সব সময় আন্তরিকতা ভাবে কথা বলবে।",
+"ADMINS": [
+"1EGPV5EZA9"
+],
+"PREFIX": "!",
+"LANGUAGE": "bn",
+"TIMEZONE": "Asia/Dhaka",
+"PORT": 8080,
+"AI_ENABLED": true,
+"AUTO_REPLY": true,
+"REPLY_TO_BOTS": false,
+"COOLDOWN": 1000,
+"FEATURES": {
+"MEDIA_DOWNLOAD": true,
+"GROUP_MANAGEMENT": true,
+"WORD_FILTER": true
+},
+"DATABASE": {
+"TYPE": "mongodb",
+"URI": "mongodb://localhost:27017/bot",
+"REDIS_ENABLED": false,
+"REDIS_URL": "redis://localhost:6379"
+},
+"WEBHOOK": {
+"ENABLED": true,
+"URL": "https://yourdomain.com/webhook"
+},
+"API_KEYS": {
+"OPENAI_API_KEY": "your_key_here",
+"GEMINI_API_KEY": "your_key_here"
+},
+"PROXY": {
+"ENABLED": false,
+"URL": "http://proxy.example.com:8080"
+},
+"LOGGING": {
+"LEVEL": "info",
+"FILE_PATH": "bot.log",
+"CONSOLE": true
+},
+"SESSION": {
+"SAVE_INTERVAL": 300,
+"MAX_HISTORY": 50,
+"CLEAR_ON_RESTART": false
+},
+"SECURITY": {
+"RATE_LIMIT": 5,
+"BLOCK_SPAM": true,
+"IP_WHITELIST": [],
+"IP_BLACKLIST": []
+}
 }
